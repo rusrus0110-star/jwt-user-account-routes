@@ -1,0 +1,29 @@
+{
+  "name": "jwt-user-account-routes",
+  "version": "1.0.0",
+  "description": "Express JWT user account routes homework project",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "express",
+    "jwt",
+    "bcrypt",
+    "authorization",
+    "nodejs"
+  ],
+  "author": "Ruslan Chyhryn",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
